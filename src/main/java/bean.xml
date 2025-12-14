@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC
+    "-//SPRING//DTD BEAN 2.0//EN"
+    "http://www.springframework.org/dtd/spring-beans-2.0.dtd">
+
+<beans>
+
+<bean id="s1" class="com.model.student" autowire="byType"></bean>
+
+
+<bean id="a1" class="com.model.addresses">
+<property name="line1" value="sssss"></property>
+<property name="line2" value="eeeeeeeeee"></property>
+<property name="city" value="sangli"></property>
+<property name="state" value="mh"></property>
+</bean>
+</beans>
